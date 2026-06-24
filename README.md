@@ -59,12 +59,12 @@ Each property is preceded in the source by a proof sketch by induction.
 
 ## Running
 ```bash
-ghc -o peano PeanoProofs.hs
+ghc -o peano Main.hs
 ./peano
 ```
 or:
 ```bash
-runghc PeanoProofs.hs
+runghc Main.hs
 ```
 > [!IMPORTANT]
 > Requires GHC and the QuickCheck package (`cabal install QuickCheck` or via Stack).
