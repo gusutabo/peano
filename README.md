@@ -48,6 +48,7 @@ QuickCheck generates a finite number of random Nat values (capped at 0–20 here
 - `propAddSuccessor` — `a + S(b) = S(a + b)`
 - `propAddCommutativity` — `a + b = b + a`
 - `propAddAssociativity` — `(a + b) + c = a + (b + c)`
+ 
 **Multiplication**
 - `propMulZero` — `a * 0 = 0`
 - `propMulRightIdentity` — `a * 1 = a`
